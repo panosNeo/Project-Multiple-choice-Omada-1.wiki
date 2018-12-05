@@ -1,1 +1,2 @@
-https://docs.google.com/spreadsheets/d/1PRD5U4p1At_dIJZ9RTOJsdRpDmRWbhBoCy9gj7_34Ug/edit?usp=sharing
+* [Λειτουργικές Απαιτήσεις](https://docs.google.com/spreadsheets/d/1PRD5U4p1At_dIJZ9RTOJsdRpDmRWbhBoCy9gj7_34Ug/edit?usp=sharing)
+* [UI](https://docs.google.com/presentation/d/1I5JHCu12f-zG3TiLlyBD2qyr885SPmPITQ3LBRlY-20/edit?usp=sharing)
