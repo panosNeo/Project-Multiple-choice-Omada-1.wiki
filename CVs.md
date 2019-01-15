@@ -1,1 +1,2 @@
 * [CV - Neokazis Panagiotis](https://drive.google.com/open?id=1lt1QtKhB6_24_fxrb2zDicY_q4Y3WDVA)
+* [CV - Spiridis Vladimiros](https://drive.google.com/file/d/1s3qZhHlImYNWoUHZaYK_uUfEs8XzVlT-/view?usp=sharing)
